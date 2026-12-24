@@ -34,7 +34,7 @@
     "@angular/cli": "^22.3.2",
     "@angular/compiler-cli": "^22.3.3",
     "@ngneat/spectator": "^22.1.0",
-    "@playwright/test": "^1.65.2",
+    "@playwright/test": "^1.66.1",
     "@types/jasmine": "^7.0.0",
     "@types/node": "^26.6.11",
     "@typescript-eslint/eslint-plugin": "^8.76.0",
